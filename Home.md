@@ -54,9 +54,9 @@ Single Artist response
 |     name    |    String   |              Name of artist.              |
 |     img     |    String   |  URL address of artist background image.  |
 | discription | String      | -                                         |
-| albums      | List<Album> | LIST of [AlbumsMetaData](#AlbumsMetaData)  |
+| albums      | List<Album> | LIST of [AlbumMetaData](#AlbumMetaData)  |
 
-### AlbumsMetaData #
+### AlbumMetaData #
 
 |  Field name  | Field type |                description               |
 |:------------:|:----------:|:----------------------------------------:|
